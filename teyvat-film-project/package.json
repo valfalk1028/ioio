@@ -1,0 +1,12 @@
+{
+  "name": "teyvat-film-project",
+  "version": "0.1.0",
+  "private": true,
+  "description": "TEYVAT FILM PROJECT official website",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "devDependencies": {
+    "vercel": "^39.2.0"
+  }
+}
